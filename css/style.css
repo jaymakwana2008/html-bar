@@ -1,0 +1,1085 @@
+@font-face {
+	font-family: 'Poppins-Regular';
+	src: url('../fonts/Poppins-Regular.eot');
+	src: url('../fonts/Poppins-Regular.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/Poppins-Regular.woff2') format('woff2'),
+		url('../fonts/Poppins-Regular.woff') format('woff'),
+		url('../fonts/Poppins-Regular.ttf') format('truetype'),
+		url('../fonts/Poppins-Regular.svg#Poppins-Regular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Poppins-Medium';
+	src: url('../fonts/Poppins-Medium.eot');
+	src: url('../fonts/Poppins-Medium.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/Poppins-Medium.woff2') format('woff2'),
+		url('../fonts/Poppins-Medium.woff') format('woff'),
+		url('../fonts/Poppins-Medium.ttf') format('truetype'),
+		url('../fonts/Poppins-Medium.svg#Poppins-Medium') format('svg');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Poppins-SemiBold';
+	src: url('../fonts/Poppins-SemiBold.eot');
+	src: url('../fonts/Poppins-SemiBold.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/Poppins-SemiBold.woff2') format('woff2'),
+		url('../fonts/Poppins-SemiBold.woff') format('woff'),
+		url('../fonts/Poppins-SemiBold.ttf') format('truetype'),
+		url('../fonts/Poppins-SemiBold.svg#Poppins-SemiBold') format('svg');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Poppins-Bold';
+	src: url('../fonts/Poppins-Bold.eot');
+	src: url('../fonts/Poppins-Bold.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/Poppins-Bold.woff2') format('woff2'),
+		url('../fonts/Poppins-Bold.woff') format('woff'),
+		url('../fonts/Poppins-Bold.ttf') format('truetype'),
+		url('../fonts/Poppins-Bold.svg#Poppins-Bold') format('svg');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Playfair", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+	margin: 0;
+}
+
+ul,
+ol {
+	margin: 0;
+	padding: 0;
+}
+
+a {
+	transition: 0.3s;
+	text-decoration: none;
+}
+img{
+	max-width: 100%;
+}
+.table {
+	display: table;
+	table-layout: fixed;
+	width: 100%;
+	height: 100%;
+}
+
+.table-cell {
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.container {
+	padding-right: 20px;
+	padding-left: 20px;
+	float: left;
+	width: 100%;
+}
+
+.row {
+	max-width: 1180px;
+	margin: 0 auto;
+}
+/*header-section-tart*/
+.header {
+	background: url(../images/banner.jpg) no-repeat;
+	height: 852px;
+	background-size: cover;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+
+.logo img {
+	max-width: 180px;
+	width: 100%;
+}
+
+.flex {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+nav {
+	text-align: center;
+}
+
+nav ul {
+	display: inline-block;
+	list-style: none;
+}
+
+nav ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+
+nav ul li a {
+	font-size: 22px;
+	line-height: 24px;
+	color: #fff;
+	font-family: 'Poppins-SemiBold';
+	text-transform: uppercase;
+}
+
+nav ul li a:hover {
+	color: #283a26;
+}
+.logo a {
+    display: inline-block;
+}
+
+.desktop-hide img {
+	display: none;
+}
+/*header-section-end*/
+/*banner-section-start*/
+.banner-section {
+	padding-top: 100px;
+	padding-bottom: 100px;
+}
+
+.banner-content h1 {
+	font-size: 80px;
+	line-height: 81px;
+	font-weight: 900;
+	max-width: 439px;
+	color: #fff;
+}
+
+.banner-content p {
+	font-family: 'Poppins-Regular';
+	font-size: 18px;
+	line-height: 25px;
+	color: #fff;
+	max-width: 500px;
+	padding-top: 34px;
+}
+
+.banner-content a {
+	font-size: 18px;
+	line-height: 20px;
+	display: inline-block;
+	margin-top: 50px;
+	max-width: 210px;
+	width: 100%;
+	padding: 21px 10px;
+	background: #d5c6ae;
+	color: #283a26;
+	text-align: center;
+	border-radius: 5px;
+	font-family: 'Poppins-SemiBold';
+}
+
+.banner-content a:hover {
+	background: #283a26;
+	color: #d5c6ae;
+}
+
+/*banner-section-end*/
+/*first-section-start*/
+.first-section {
+	padding-top: 100px;
+	padding-bottom: 100px;
+}
+
+.top-content {
+	text-align: center;
+}
+
+.top-content h2 {
+	font-size: 36px;
+	line-height: 37px;
+	color: #283a26;
+	font-weight: 900;
+}
+
+.top-content p {
+	font-size: 18px;
+	line-height: 25px;
+	max-width: 617px;
+	margin: 0 auto;
+	padding-top: 32px;
+	font-family: 'Poppins-Regular';
+}
+
+.mrg {
+	margin: 0 -20px;
+
+}
+
+.hover-box {
+	margin-top: 38px;
+	z-index: 1;
+}
+
+.boxis {
+	width: 33.33%;
+	float: left;
+	padding: 0 20px;
+}
+
+.box-hover {
+	text-align: center;
+	position: relative;
+	transition: ease-in-out 0.5s;
+}
+
+.hover-icon h3 {
+	font-size: 30px;
+	line-height: 31px;
+	color: #283a26;
+	padding-top: 28px;
+	transition: 0.5s;
+}
+
+.box-hover:after {
+	content: "";
+	background: #283a26;
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 0;
+}
+
+.hover-icon {
+	position: relative;
+	z-index: 1;
+}
+
+.box-hover:hover .hover-icon h3,
+.box-hover:hover .hover-icon p,
+.box-hover:hover .hover-icon a {
+	color: #fff;
+}
+
+.hover-icon p {
+	font-size: 18px;
+	line-height: 25px;
+	padding-top: 24px;
+	transition: 0.5s;
+	font-family: 'Poppins-Regular';
+
+}
+
+.box-hover:hover:after {
+	height: 100%;
+	border-radius: 10px;
+}
+
+.hover-icon {
+	padding: 50px 25px;
+}
+
+.hover-icon {
+	border-radius: 5px;
+}
+
+.hover-icon a {
+	font-size: 18px;
+	line-height: 20px;
+	margin-top: 55px;
+	display: inline-block;
+	font-family: 'Poppins-SemiBold';
+	color: #283a26;
+	position: relative;
+	z-index: 1;
+	transition: 0.5s;
+	text-transform: uppercase;
+}
+
+.hover-icon i {
+    max-width: 90px;
+    width: 100%;
+    padding: 15px 15px;
+    border-radius: 50%;
+    font-size: 50px;
+    line-height: 51px;
+    background: #283a26;
+    color: #d5c6ae;
+    transition: 0.5s;
+}
+
+.box-hover:hover .hover-icon>i {
+	background: #d5c6ae;
+	color: #283a26;
+	max-width: 90px;
+	width: 100%;
+	padding: 15px 15px;
+	border-radius: 50%;
+}
+
+/*first-section-end*/
+
+/*second-sectio-start*/
+.second-section {
+	padding-top: 100px;
+	padding-bottom: 100px;
+	background: #d5c6ae;
+}
+
+.right-content {
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.head-content h4 {
+	font-size: 36px;
+	line-height: 38px;
+	color: #283a26;
+	font-weight: 900;
+}
+
+.head-content {
+	text-align: center;
+}
+
+.second-section .table {
+	margin-top: 100px;
+}
+
+.head-content p {
+	font-size: 18px;
+	line-height: 25px;
+	padding-top: 27px;
+	font-family: 'Poppins-Regular';
+	max-width: 607px;
+	margin: 0 auto;
+}
+
+.right-content h5 {
+	font-size: 60px;
+	line-height: 62px;
+	color: #283a26;
+	font-family: 'Poppins-Bold';
+}
+
+.right-content h6 {
+	font-size: 30px;
+	line-height: 32px;
+	font-weight: 900;
+	padding-top: 32px;
+	color: #283a26;
+}
+
+.right-content p {
+	font-size: 18px;
+	line-height: 25px;
+	font-family: 'Poppins-Regular';
+	padding-top: 28px;
+	max-width: 561px;
+}
+
+/*second-section-end*/
+/*third-section-start*/
+.third-section{
+      padding-right: 120px;
+}
+.half-box {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+}
+
+.half-content {
+	width: 50%;
+	float: left;
+	line-height: 1px;
+}
+
+.half-content h4 {
+	font-size: 36px;
+	line-height: 37px;
+	color: #283a26;
+	font-weight: 900;
+}
+
+.half-content h3 {
+	font-size: 30px;
+	line-height: 34px;
+	color: #283a26;
+	font-weight: 900;
+	padding-top: 30px;
+}
+
+.half-content p {
+	font-size: 18px;
+	line-height: 25px;
+	font-family: 'Poppins-Regular';
+	padding-top: 30px;
+}
+
+/*third-section-end*/
+.five-section {
+	padding-top: 100px;
+	padding-bottom: 100px;
+}
+
+.form-section {
+	width: 70%;
+	float: left;
+}
+.heading-top h4 {
+	font-size: 36px;
+	line-height: 38px;
+	font-weight: 700;
+	color: #283a26;
+
+}
+
+.form label {
+	font-size: 18px;
+	line-height: 20px;
+	padding-top: 30px;
+	display: block;
+	font-family: 'Poppins-Regular';
+}
+
+
+input[type="text"]:focus {
+	outline: 0;
+}
+
+input[type="Email"]:focus {
+	outline: 0;
+}
+
+input[type="text"] {
+	max-width: 372px;
+	width: 100%;
+	padding: 10px 10px;
+	box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+	border: 0;
+	border-radius: 5px;
+	margin-top: 20px;
+	height: 80px;
+}
+
+.form-mail label {
+	display: inline-block;
+	font-size: 18px;
+	line-height: 20px;
+	padding-top: 30px;
+	display: inline-block;
+}
+
+input[type="Email"] {
+	max-width: 372px;
+	width: 100%;
+	padding: 10px 10px;
+	box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+	border: 0;
+	border-radius: 5px;
+	height: 80px;
+	margin-top: 20px;
+}
+
+.form {
+	width: 50%;
+	float: left;
+}
+
+.textarea h4 {
+	font-size: 18px;
+	line-height: 20px;
+	padding-top: 30px;
+	display: inline-block;
+	font-family: 'Poppins-Regular';
+}
+
+textarea:focus {
+	outline: 0;
+}
+
+textarea {
+	box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+	border: 0;
+	border-radius: 5px;
+	margin-top: 20px;
+	width: 785px;
+	height: 170px;
+	resize: none;
+}
+
+iframe {
+	width: 100%;
+	max-width: 369px;
+	box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+	border-radius: 5px;
+	height: 411px;
+}
+
+.form-main {
+	width: 30%;
+	float: right;
+}
+
+::placeholder {
+	font-size: 18px;
+	line-height: 20px;
+}
+
+::placeholder {
+	padding-left: 10px;
+	padding-top: 10px;
+}
+
+input[type="submit"] {
+	font-size: 18px;
+	line-height: 20px;
+	color: #d5c6ae;
+	background: #283a26;
+	max-width: 201px;
+	width: 100%;
+	display: inline-block;
+	text-align: center;
+	padding: 20px 10px;
+	border-radius: 5px;
+	margin-top: 30px;
+	text-transform: uppercase;
+	font-family: 'Poppins-Regular';
+	border: 2px solid #283a26;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+	border: 2px solid #283a26;
+	background: none;
+	color: #283a26;
+}
+
+/*four-section-start*/
+.four-section {
+	padding-top: 100px;
+	padding-bottom: 100px;
+	background: #d5c6ae;
+}
+
+.profile-img {
+	width: 33.33%;
+	float: left;
+	padding: 0 20px;
+}
+
+.heading h2 {
+	font-size: 36px;
+	line-height: 37px;
+	color: #283a26;
+	font-weight: 900;
+}
+
+.heading {
+	text-align: center;
+}
+
+.heading p {
+	font-size: 18px;
+	line-height: 20px;
+	padding-top: 20px;
+	font-family: 'Poppins-Regular';
+}
+
+.profile-content {
+	text-align: center;
+	position: relative;
+	transition: ease-in-out 0.5s;
+}
+.profile-content:after{
+	content: "";
+	background: #283a26;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 0;
+	position: absolute;
+}
+.profile-box {
+    margin-top: 50px;
+}
+.boxs {
+	position: relative;
+	z-index: 1;
+}
+.profile-content:hover:after{
+	height: 100%;
+}
+.profile-content:hover .boxs h4, .profile-content:hover .boxs p, .profile-content:hover .boxs i{
+	color: #fff;
+}
+.boxs {
+	padding: 50px 40px;
+}
+
+.boxs h4 {
+	font-size: 30px;
+	line-height: 31px;
+	padding-top: 50px;
+	font-weight: 900;
+	transition: 0.5s;
+}
+
+.boxs p {
+	font-size: 18px;
+	line-height: 25px;
+	font-family: 'Poppins-Regular';
+	padding-top: 15px;
+	transition: 0.5s;
+}
+
+.boxs i {
+	font-size: 16px;
+	line-height: 18px;
+	color: #283a26;
+	margin-top: 30px;
+	margin-right: 12px;
+	cursor: pointer;
+	transition: 0.5s;
+
+}
+
+.boxs i:hover {
+	color: #fff;
+}
+
+.boxs img {
+	border-radius: 100%;
+}
+
+/*four-section-end*/
+/*footer-section-start*/
+.footer-section {
+	padding-top: 40px;
+	padding-bottom: 40px;
+	background: #283a26;
+}
+
+.d-flex {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.ss-icon a {
+	color: #fff;
+	margin-right: 10px;
+	font-size: 16px;
+	line-height: 17px;
+}
+
+.copy {
+	font-size: 18px;
+	line-height: 17px;
+	color: #fff;
+	font-family: 'Poppins-Regular';
+	transition: 0.3s;
+}
+
+.ss-icon a>i:hover {
+	color: #d5c6ae;
+}
+
+/*footer-section-end*/
+.animatable {
+  /* initially hide animatable objects */
+  visibility: hidden;
+
+  /* initially pause animatable objects their animations */
+  animation-play-state: paused;
+}
+
+/* show objects being animated */
+.animated {
+  visibility: visible;
+
+  animation-fill-mode: both;
+  animation-duration: 1s;
+  animation-play-state: running;
+}
+/*media-quary-start*/
+@media(max-width: 1025px){
+	.header {
+    height: auto;
+}
+.hover-icon {
+    padding: 50px 0px;
+}
+.right-content {
+    padding-left: 15px;
+}
+.boxs {
+    padding: 50px 10px;
+}
+input[type="text"] {
+    max-width: 300px;
+    height: 70px;
+}
+input[type="Email"] {
+    max-width: 300px;
+    height: 70px;
+}
+textarea {
+    width: 645px;
+    height: 155px;
+}
+}
+@media(max-width: 1023px){
+	.banner-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.first-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.hover-box {
+    margin-top: 30px;
+}
+.hover-icon {
+    padding: 20px 0px;
+}
+.hover-icon p {
+    font-size: 17px;
+    line-height: 23px;
+    padding-top: 20px;
+}
+.boxis {
+    padding: 0 7px;
+}
+.mrg {
+    margin: 0 -7px;
+}
+.second-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.second-section .table {
+    margin-top: 50px;
+}
+.right-content h6 {
+    padding-top: 20px;
+}
+.right-content p {
+    padding-top: 20px;
+}
+.half-content h3 {
+    padding-top: 20px;
+}
+.half-content p {
+    padding-top: 20px;
+}
+.four-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.profile-box {
+    margin-top: 30px;
+}
+.profile-img {
+    padding: 0 7px;
+}
+.boxs {
+    padding: 30px 6px;
+}
+.boxs h4 {
+    padding-top: 20px;
+}
+textarea {
+    width: 625px;
+}
+.five-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.footer-section {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+}
+@media(max-width: 979px){
+	nav ul li {
+    padding-right: 10px;
+}
+nav ul li a {
+    font-size: 20px;
+    line-height: 22px;
+}
+.hover-icon h3 {
+    padding-top: 20px;
+}
+.hover-icon p {
+    font-size: 15px;
+    line-height: 20px;
+    padding-top: 15px;
+}
+.boxis {
+    padding: 0 1px;
+}
+.mrg{
+	margin: 0 -1px;
+}
+.hover-icon a {
+    margin-top: 20px;
+}
+.right-content h5 {
+    font-size: 50px;
+    line-height: 51px;
+}
+.right-content h6 {
+    font-size: 27px;
+    line-height: 28px;
+    padding-top: 10px;
+}
+.right-content {
+    display: block;
+}
+.left-content img {
+    max-width: 100%;
+    width: 100%;
+}
+.right-content {
+    padding-left: 0;
+}
+.second-section .table:nth-child(3) {
+    display: flex;
+    flex-direction: column;
+}
+.right-content {
+    order: 2;
+}
+.right-content p {
+    max-width: none;
+}
+.second-section .table {
+    margin-top: 30px;
+}
+.third-section {
+    padding-right: 0;
+}
+.half-content h4 {
+    font-size: 36px;
+    line-height: 27px;
+}
+.half-content h3 {
+    font-size: 28px;
+    line-height: 30px;
+}
+.half-content p {
+    font-size: 17px;
+    line-height: 23px;
+}
+.boxs h4 {
+    padding-top: 15px;
+}
+.boxs i {
+    margin-top: 20px;
+}
+.boxs p {
+    font-size: 15px;
+    line-height: 23px;
+}
+.profile-box {
+    margin-top: 20px;
+}
+.form-section {
+    width: 100%;
+    float: none;
+}
+textarea {
+    width: 730px;
+}
+input[type="text"] {
+    max-width: 348px;
+}
+input[type="Email"] {
+     max-width:372px;
+}
+.form-main {
+    width: 100%;
+    float: none;
+}
+}
+@media(max-width: 767px){
+	.desktop-hide img{
+		display: block;
+	}
+	.header .desktop-hide img:last-child{
+		display: none;
+	}
+	.mm-wrapper--opened .desktop-hide img:first-child{
+		display: none;
+	}
+	.mm-wrapper--opened .desktop-hide img:last-child{
+		display: block;
+	}
+	nav {
+    display: none;
+}
+iframe {
+	width: 100%;
+	max-width: none;
+}
+
+.five-section .row{
+	display: flex;
+	flex-wrap: wrap;
+}
+.form-section {
+    order: 2;
+}
+.bottom-btn{
+	order: 3;
+}
+
+.logo {
+    text-align: center;
+    margin: 0  auto;
+}
+.header {
+    padding-top: 10px;
+}
+.banner-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.banner-content {
+    text-align: center;
+}
+.banner-content h1 {
+    margin: 0 auto;
+}
+.banner-content p {
+    margin: 0 auto;
+}
+.boxis {
+    width: 100%;
+    float: none;
+}
+.first-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.right-content {
+    order: 2;
+    text-align: center;
+}
+.half-content {
+    width: 100%;
+    float: none;
+}
+.half-box {
+    flex-direction: column;
+}
+.half-content img{
+	width: 100%;
+}
+    .third-section{
+    	padding-right: 20px;
+    }
+    .profile-img {
+    width: 100%;
+    float: none;
+}
+.third-section {
+    padding-right: 0px;
+    padding-top: 40px;
+    padding-left: 0;
+}
+.four-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.five-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.half-content h4, p, h3 {
+    padding: 0 20px;
+}
+iframe {
+    height: auto;
+}
+}
+@media(max-width: 640px){
+	textarea {
+    width: 600px;
+}
+.half-content {
+    text-align: center;
+}
+.d-flex {
+    flex-direction: column;
+    gap: 20px;
+}
+.copy {
+    order: 3;
+}
+.ss-icon {
+    order: 2;
+}
+input[type="text"] {
+    max-width: 280px;
+}
+}
+@media(max-width: 480px){
+	input[type="text"] {
+    max-width: 440px;
+}
+.form {
+    width: 100%;
+    float: none;
+  
+}
+input[type="Email"] {
+    max-width: 440px;
+}
+textarea {
+    width: 438px;
+}
+.banner-content h1 {
+    font-size: 71px;
+    line-height: 71px;
+}
+}
+@media(max-width: 320px){
+	textarea {
+    width: 100%;
+    max-width: 100%;
+}
+.bottom-btn {
+    text-align: center;
+}
+textarea {
+    height: 100px;
+}
+}
+
+/*media-quary-end*/
